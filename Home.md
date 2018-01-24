@@ -1,6 +1,6 @@
 * [MVP List](https://github.com/afarahmand/kicks/wiki/MVP-List)
-* DB Schema
-* Routes
-* Sample State
-* Component Hierarchy
-* Wireframes
+* [DB Schema](https://github.com/afarahmand/kicks/wiki/Database-Schema)
+* [Routes](https://github.com/afarahmand/kicks/wiki/Routes)
+* [Sample State](https://github.com/afarahmand/kicks/wiki/Sample-State)
+* [Component Hierarchy](https://github.com/afarahmand/kicks/wiki/Component-Hierarchy)
+* [Wireframes](https://github.com/afarahmand/kicks/wiki/Wireframes)
