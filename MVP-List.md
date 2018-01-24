@@ -15,6 +15,11 @@ Kicks (name subject to change in the near future), a Kickstarter clone, is an we
 5. Categories / Discover feature
 
 6. Profile
+   * shows number of projects backed
+   * shows month and year user registered account
+   * shows a short user biography
+   * shows links to user's personal web site
+   * shows a list of project's backed
 
 7. Recommended for you
    * displays a subset of projects available for backing, where the subset is personalized to the user
