@@ -1,0 +1,11 @@
+View skeleton(shows page structure w/o components)
+- Home page (path = '/'), includes search feature
+  - Sign In page ('login?ref=nav'
+    - Sign Up page ('/signup')
+  - Start a project ('/learn?ref=nav')
+    - Get started (arrive after clicking start a project button) ('/start?ref=learn_top')
+      - edit project page (/projects)
+  - Backed projects & rewards page (/profile/backings)
+  - Discover (/discover/advanced)
+  - Profile (/profile)
+  - Recommended Projects (/recommendations)
