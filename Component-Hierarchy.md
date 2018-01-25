@@ -1,3 +1,16 @@
+View skeleton(shows page structure w/o components)
+- Home page (path = '/'), includes search feature
+  - Sign In page ('login?ref=nav'
+    - Sign Up page ('/signup')
+  - Start a project ('/learn?ref=nav')
+    - Get started (arrive after clicking start a project button) ('/start?ref=learn_top')
+      - edit project page (/projects)
+  - Backed projects & rewards page (/profile/backings)
+  - Discover (/discover/advanced)
+  - Profile (/profile)
+  - Recommended Projects (/recommendations)
+  
+
 - App
   - Main Page
     - top bar (just says Kickstarter and has a link)
@@ -24,6 +37,8 @@
     - Subscribe newsletter(display changes based on button press, probably state)
     - language drop-down bar(controls state for many above elements with text)
     - currency drop-down(controls state)
+  
+  { MVP 2 }
   - New Project Page
     - Choose category drop-down box(has state)
     - project title input text (state)
@@ -35,5 +50,6 @@
     - Story
     - Profile
     - Account
+  { MVP 2 }
 
 I didn't realize it yesterday but I feel like I am trying to do too much in this project.  I probably need to reduce the amount of material I cloning and just focus on the components that support the MVPs before trying to complete all the sections.
