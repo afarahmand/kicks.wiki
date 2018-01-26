@@ -1,1 +1,18 @@
-!
+FE
+  - /signin
+  - /signup
+  - /newproject
+  - /editproject
+  - /discover
+  - /discover/recommended
+  - /profile
+BE API
+  users
+    GET api/user/:id - user show page info
+    POST api/users - sign up
+  projects
+    GET api/projects - returns relevant projects based on criteria (search\discover\recommended)
+    GET api/projects/:id - return project
+    POST api/projects - create new project
+    PATCH api/projects/:id - edit/update project
+    DELETE api/projects/:id - delete a project
