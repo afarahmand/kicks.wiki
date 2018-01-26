@@ -7,6 +7,7 @@ Kicks (name subject to change in the near future), a Kickstarter clone, is an we
 2. Project management
    * project creation
    * project editions and updates
+   * project show page
 
 3. Search
 
