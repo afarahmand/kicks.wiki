@@ -1,4 +1,4 @@
-FE
+# FE
   - /signin
   - /signup
   - /newproject
@@ -6,7 +6,8 @@ FE
   - /discover
   - /discover/recommended
   - /profile
-BE API
+
+# BE API
   - users
     - GET api/user/:id - user show page info
     - POST api/users - sign up
