@@ -7,5 +7,6 @@ View skeleton(shows page structure w/o components)
       - edit project page (/projects)
   - Backed projects & rewards page (/profile/backings)
   - Discover (/discover/advanced)
+    - Project show page
   - Profile (/profile)
   - Recommended Projects (/recommendations)
