@@ -9,4 +9,5 @@ View skeleton(shows page structure w/o components)
   - Discover (/discover/advanced)
     - Project show page
   - Profile (/profile)
+    - edit user page
   - Recommended Projects (/recommendations)
