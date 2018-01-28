@@ -3,8 +3,6 @@ View skeleton(shows page structure w/o components)
   - Sign In page ('login?ref=nav'
     - Sign Up page ('/signup')
   - Start a project ('/learn?ref=nav')
-    - Get started (arrive after clicking start a project button) ('/start?ref=learn_top')
-      - edit project page (/projects)
   - Backed projects & rewards page (/profile/backings)
   - Discover (/discover/advanced)
     - Project show page
