@@ -38,5 +38,5 @@
 
 # categories
 ------------
-# id; integer; primary key, not null, indexed
-# name; string; not null, unique
+* id; integer; primary key, not null, indexed
+* name; string; not null, unique
