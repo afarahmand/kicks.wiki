@@ -26,7 +26,7 @@
        id: 1;
        amount: 20,
        description: "We can do so and so with this much...",
-       reward: ["A widget from our first production run!", "A visit to the factory!"],
+       reward: "A widget from our first production run!",
        project_id: 1
      }
    }
