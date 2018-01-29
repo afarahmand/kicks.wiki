@@ -7,29 +7,31 @@
 * email\username; string not null, indexed, unique
 * password_digest; string; not null, 
 * session_token; string; not null, unique, indexed
-* join_date; datetime; not null
-* name; string;
-* biography; text;
-* picture; blob?; 
-* location; string
-* time_zone; string; inclusion in set of available time zones
-* vanity_url; string; unique, indexed
+* name; string; not null
 
 - email\username is used for login and cannot be changed after sign-up
-- name is displayed and can be modified as desired by the user
 
 # projects table
 ----------------
-* title; string;
+* id; integer; unique, not null, indexed
+* title; string; not null
 * category; string; inclusion in set of available categories, not null
-* country of permanent residence; string; inclusion in, not null
-* image; blob?;
-* blurb; text;
-* subcategory; string; inclusion in;
-* project_location; string;
+* image_url; string;
+* description; text;
 * date_of_expiry; datetime; not null
-* funding_goal; integer; not null
-* project_collaborators; ....(add more details later)
+* funding_goal; integer; not null,
 
+# backings table
+----------------
+* id; integer; primary key, unique, not null
+* project_id; integer; foreign-key, not null
+* user_id; integer; foreign-key, not null
+* amount; integer; not null
 
-
+# rewards table
+---------------
+* id; integer; primary key, unique
+* project_id; integer; not null, foreign-key
+* amount; integer; not null
+* description; text;
+* reward; string; not null
