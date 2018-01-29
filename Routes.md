@@ -1,11 +1,12 @@
 # FE
+  - /
   - /signin
   - /signup
   - /newproject
-  - /editproject
+  - /project/:id
+  - /project/:id/addreward
   - /discover
   - /discover/recommended
-  - /profile
 
 # BE API
   - users
@@ -17,3 +18,5 @@
     - POST api/projects - create new project
     - PATCH api/projects/:id - edit/update project
     - DELETE api/projects/:id - delete a project
+  - rewards
+    
