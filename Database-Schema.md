@@ -35,3 +35,8 @@
 * amount; integer; not null
 * description; text;
 * reward; string; not null
+
+# categories
+------------
+# id; integer; primary key, not null, indexed
+# name; string; not null, unique
