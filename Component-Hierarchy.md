@@ -1,4 +1,3 @@
-----
 Root
   * App
     * Top bar
@@ -11,29 +10,28 @@ Top Bar
 
 All other components rendered in main page
 
-  Route /#/
+  * Route /#/
     * Statistics Bar
     * Category Container + Category Index
   
-  Route /#/signin
-  Route /#/signup
+  * Route /#/signin
+  * Route /#/signup
     * SessionFormContainer, SessionForm
     * state: errors
   
-  Route /#/newproject
+  * Route /#/newproject
     * ProjectFormContainer + ProjectForm
-    state: errors
+    * state: errors
   
-  Route /#/project/:id
+  * Route /#/project/:id
     * ProjectShowContainer + ProjectShow
-    state: projects[:id], user[:id]
+    * state: projects[:id], user[:id]
   
-  Route /#/project/:id/addreward
+  * Route /#/project/:id/addreward
     * RewardFormContainer + RewardForm
-    state: projects[:id]
+    * state: projects[:id]
   
-  Route /#/discover
-  Route /#/discover/recommended
+  * Route /#/discover
+  * Route /#/discover/recommended
     * ProjectsIndexContainer + ProjectsIndex
-    state: projects
------
+    * state: projects
