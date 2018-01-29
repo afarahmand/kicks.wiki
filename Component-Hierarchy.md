@@ -1,3 +1,4 @@
+----
 Root
   * App
     * Top bar
@@ -35,3 +36,4 @@ All other components rendered in main page
   Route /#/discover/recommended
     * ProjectsIndexContainer + ProjectsIndex
     state: projects
+-----
