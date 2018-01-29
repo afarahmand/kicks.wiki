@@ -6,7 +6,6 @@ Quickstarter, a Kickstarter clone, is a web site that allows users to propose pr
 
 2. Project management
    * project creation
-   * project editions and updates (optional?)
    * project show page
 
 3. Search
