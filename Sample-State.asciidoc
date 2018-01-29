@@ -1,3 +1,4 @@
+----
 {
  ui: {
    search_clicked: false
@@ -47,3 +48,4 @@
      }
    }
 }
+----
