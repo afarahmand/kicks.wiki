@@ -40,3 +40,19 @@
 ------------
 * id; integer; primary key, not null, indexed
 * name; string; not null, unique
+
+# Associations
+
+User
+* has many projects
+* has many backings
+
+Projects
+* belongs to user
+* belongs to category
+* has many backings
+* has many rewards
+* has many backers through backings
+
+Rewards
+* belongs to project
