@@ -1,14 +1,15 @@
 # Users
 
-| col-name        | data type |      details               |
-| --------------- | --------- | -------------------------- |
-| id              | integer   | not null, primary key      |
-| created_at      | datetime  | not null                   |
-| updated_at      | datetime  | not null                   |
-| email\username  | string    | not null, indexed, unique  |
-| password_digest | string    | not null                   |
-| session_token   | string    | not null, unique, indexed  |
-| name            | string    | not null                   |
+| col-name        | data type     |      details               |
+| --------------- | ------------- | -------------------------- |
+| id              | integer       | not null, primary key      |
+| created_at      | datetime      | not null                   |
+| updated_at      | datetime      | not null                   |
+| email\username  | string        | not null, indexed, unique  |
+| password_digest | string        | not null                   |
+| session_token   | string        | not null, unique, indexed  |
+| name            | string        | not null                   |
+| backings_id []  | integer array |                            |
 
 # Projects
 
@@ -52,6 +53,7 @@
 User
 * has many projects
 * has many backings
+* has many rewards through backings
 
 Projects
 * belongs to user
