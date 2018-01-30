@@ -1,58 +1,57 @@
-Users table
-|-------------------------------------------------|
-| col-name  | data type |      details               |
-|                                                 |
-| id       | integer | not null, primary key      |
-| created_at | datetime | not null                   |
-| updated_at | datetime | not null                   |
-| email\username | string | not null, indexed, unique |
-| password_digest | string | not null |
-| session_token | string | not null, unique, indexed |
-| name          | string | not null |
+# Users
 
+| col-name        | data type |      details               |
+| --------------- | --------- | -------------------------- |
+| id              | integer   | not null, primary key      |
+| created_at      | datetime  | not null                   |
+| updated_at      | datetime  | not null                   |
+| email\username  | string    | not null, indexed, unique  |
+| password_digest | string    | not null                   |
+| session_token   | string    | not null, unique, indexed  |
+| name            | string    | not null                   |
 
-# Users table
------------
-**col-name** | **data type** | **details**
-* id; integer; not null, primary key
-* created_at; datetime; not null
-* updated_at; datetime; not null
-* email\username; string not null, indexed, unique
-* password_digest; string; not null, 
-* session_token; string; not null, unique, indexed
-* name; string; not null
+# Projects
 
-- email\username is used for login and cannot be changed after sign-up
+| col-name        | data type |      details               |
+| --------------- | --------- | -------------------------- |
+| id              | integer   | not null, primary key      |
+| created_at      | datetime  | not null                   |
+| updated_at      | datetime  | not null                   |
+| title           | string    | not null                   |
+| category        | string    | inclusion, not null        |
+| image_url       | string    |                            |
+| description     | text      |                            |
+| date_of_expiry  | datetime  | not null                   |
+| funding_goal    | integer   | not null                   |
 
-# projects table
-----------------
-* id; integer; unique, not null, indexed
-* title; string; not null
-* category; string; inclusion in set of available categories, not null
-* image_url; string;
-* description; text;
-* date_of_expiry; datetime; not null
-* funding_goal; integer; not null,
+# Backings
 
-# backings table
-----------------
-* id; integer; primary key, unique, not null
-* project_id; integer; foreign-key, not null
-* user_id; integer; foreign-key, not null
-* amount; integer; not null
+| col-name        | data type |      details               |
+| --------------- | --------- | -------------------------- |
+| id              | integer   | not null, primary key      |
+| created_at      | datetime  | not null                   |
+| updated_at      | datetime  | not null                   |
+| project_id      | integer   | not null, foreign-key      |
+| user_id         | integer   | not null, foreign-key      |
+| reward_id       | integer   | not null, foreign-key      |
 
-# rewards table
----------------
-* id; integer; primary key, unique
-* project_id; integer; not null, foreign-key
-* amount; integer; not null
-* description; text;
-* reward; string; not null
+# Rewards
 
-# categories
-------------
-* id; integer; primary key, not null, indexed
-* name; string; not null, unique
+| col-name        | data type |      details               |
+| --------------- | --------- | -------------------------- |
+| id              | integer   | not null, primary key      |
+| created_at      | datetime  | not null                   |
+| updated_at      | datetime  | not null                   |
+| amount          | integer   | not null                   |
+| description     | text      |                            |
+| reward          | string    | not null                   |
+
+# Rewards
+
+| col-name        | data type |      details               |
+| --------------- | --------- | -------------------------- |
+| id              | integer   | not null, primary key      |
+| name            | string    | not null, unique           |
 
 # Associations
 
