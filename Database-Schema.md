@@ -45,13 +45,7 @@
 | amount          | integer   | not null                   |
 | description     | text      |                            |
 | reward          | string    | not null                   |
-
-# Rewards
-
-| col-name        | data type |      details               |
-| --------------- | --------- | -------------------------- |
-| id              | integer   | not null, primary key      |
-| name            | string    | not null, unique           |
+| project_id      | integer   | not null, foreign-key      |
 
 # Associations
 
