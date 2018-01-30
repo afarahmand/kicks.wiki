@@ -18,3 +18,5 @@ Quickstarter, a Kickstarter clone, is a web site that allows users to propose pr
 6. Categories / Discover feature (1 day)
 
 7. A production README (0.5 days)
+
+1,2,3,5,6,4,7
