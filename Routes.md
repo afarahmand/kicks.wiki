@@ -19,4 +19,6 @@
     - PATCH api/projects/:id - edit/update project
     - DELETE api/projects/:id - delete a project
   - rewards
-    
+    - GET api/projects/:id/rewards - returns a project's rewards
+    - POST api/projects/:id/rewards - create new reward for a project
+    - DELETE api/projects/:id/reward/:id - delete a project's reward
