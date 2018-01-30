@@ -11,6 +11,8 @@
 | name            | string        | not null                   |
 | backings_id []  | integer array |                            |
 
+- backings_id [] references backings
+
 # Projects
 
 | col-name        | data type |      details               |
@@ -24,6 +26,9 @@
 | description     | text      |                            |
 | date_of_expiry  | datetime  | not null                   |
 | funding_goal    | integer   | not null                   |
+| user_id         | integer   | not null, foreign-key      |
+
+user_id references users
 
 # Backings
 
@@ -36,6 +41,10 @@
 | user_id         | integer   | not null, foreign-key      |
 | reward_id       | integer   | not null, foreign-key      |
 
+project_id references projects
+user_id references users
+reward_id references rewards
+
 # Rewards
 
 | col-name        | data type |      details               |
@@ -47,6 +56,8 @@
 | description     | text      |                            |
 | reward          | string    | not null                   |
 | project_id      | integer   | not null, foreign-key      |
+
+project_id references projects
 
 # Associations
 
