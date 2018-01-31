@@ -9,7 +9,7 @@
 | password_digest | string        | not null                   |
 | session_token   | string        | not null, unique, indexed  |
 | name            | string        | not null                   |
-| backings_id []  | integer array |                            |
+| backings_id []  | integer array | foreign-key                |
 
 - backings_id [] references backings
 
@@ -37,7 +37,6 @@ user_id references users
 | id              | integer   | not null, primary key      |
 | created_at      | datetime  | not null                   |
 | updated_at      | datetime  | not null                   |
-| project_id      | integer   | not null, foreign-key      |
 | user_id         | integer   | not null, foreign-key      |
 | reward_id       | integer   | not null, foreign-key      |
 
