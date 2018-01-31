@@ -3,10 +3,10 @@
 | col-name        | data type     |      details               |
 | --------------- | ------------- | -------------------------- |
 | id              | integer       | not null, primary key      |
-| email\username  | varchar       | not null, indexed, unique  |
-| password_digest | varchar       | not null                   |
-| session_token   | varchar       | not null, unique, indexed  |
-| name            | varchar       | not null                   |
+| email\username  | string        | not null, indexed, unique  |
+| password_digest | string        | not null                   |
+| session_token   | string        | not null, unique, indexed  |
+| name            | string        | not null                   |
 | created_at      | datetime      | not null                   |
 | updated_at      | datetime      | not null                   |
 
@@ -15,9 +15,9 @@
 | col-name         | data type |      details               |
 | ---------------- | --------- | -------------------------- |
 | id               | integer   | not null, primary key      |
-| project_title    | varchar   | not null                   |
+| project_title    | string    | not null                   |
 | description      | text      | not null                   |
-| category         | varchar   | not null, inclusion        |
+| category         | string    | not null, inclusion        |
 | funding_end_date | datetime  | not null                   |
 | funding_goal     | integer   | not null                   |
 | user_id          | integer   | not null, foreign-key      |
