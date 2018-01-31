@@ -47,15 +47,15 @@ reward_id references rewards
 
 # Rewards
 
-| col-name        | data type |      details               |
-| --------------- | --------- | -------------------------- |
-| id              | integer   | not null, primary key      |
-| created_at      | datetime  | not null                   |
-| updated_at      | datetime  | not null                   |
-| amount          | integer   | not null                   |
-| description     | text      |                            |
-| reward          | string    | not null                   |
-| project_id      | integer   | not null, foreign-key      |
+| col-name        | data type |      details                                         |
+| --------------- | --------- | ---------------------------------------------------- |
+| id              | integer   | not null, primary key                                |
+| created_at      | datetime  | not null                                             |
+| updated_at      | datetime  | not null                                             |
+| amount          | integer   | not null, unique in combination with each project_id |
+| description     | text      |                                                      |
+| reward          | string    | not null                                             |
+| project_id      | integer   | not null, foreign-key                                |
 
 project_id references projects
 
