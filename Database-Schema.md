@@ -47,16 +47,17 @@ reward_id references rewards
 
 # Projects
 
-| col-name        | data type |      details               |
-| --------------- | --------- | -------------------------- |
-| id              | integer   | not null, primary key      |
-| project_title   | varchar   | not null                   |
-| description     | text      | not null                   |
-| category        | varchar   | not null, inclusion        |
-| 
-| user_id         | integer   | not null, foreign-key      |
-| created_at      | datetime  | not null                   |
-| updated_at      | datetime  | not null                   |
+| col-name         | data type |      details               |
+| ---------------- | --------- | -------------------------- |
+| id               | integer   | not null, primary key      |
+| project_title    | varchar   | not null                   |
+| description      | text      | not null                   |
+| category         | varchar   | not null, inclusion        |
+| funding_end_date | datetime  | not null                   |
+| funding_goal     | integer   | not null                   |
+| user_id          | integer   | not null, foreign-key      |
+| created_at       | datetime  | not null                   |
+| updated_at       | datetime  | not null                   |
 
 user_id references users
 
