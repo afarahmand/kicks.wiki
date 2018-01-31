@@ -10,6 +10,22 @@
 | session_token   | varchar       | not null, unique, indexed  |
 | name            | varchar       | not null                   |
 
+# Projects
+
+| col-name         | data type |      details               |
+| ---------------- | --------- | -------------------------- |
+| id               | integer   | not null, primary key      |
+| project_title    | varchar   | not null                   |
+| description      | text      | not null                   |
+| category         | varchar   | not null, inclusion        |
+| funding_end_date | datetime  | not null                   |
+| funding_goal     | integer   | not null                   |
+| user_id          | integer   | not null, foreign-key      |
+| created_at       | datetime  | not null                   |
+| updated_at       | datetime  | not null                   |
+
+user_id references users
+
 # Backings
 
 | col-name        | data type |      details               |
@@ -44,22 +60,6 @@ backings_id references backings
 | updated_at      | datetime  | not null                   |
 
 reward_id references rewards
-
-# Projects
-
-| col-name         | data type |      details               |
-| ---------------- | --------- | -------------------------- |
-| id               | integer   | not null, primary key      |
-| project_title    | varchar   | not null                   |
-| description      | text      | not null                   |
-| category         | varchar   | not null, inclusion        |
-| funding_end_date | datetime  | not null                   |
-| funding_goal     | integer   | not null                   |
-| user_id          | integer   | not null, foreign-key      |
-| created_at       | datetime  | not null                   |
-| updated_at       | datetime  | not null                   |
-
-user_id references users
 
 # Rewards
 
