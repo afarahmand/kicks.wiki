@@ -3,12 +3,12 @@
 | col-name        | data type     |      details               |
 | --------------- | ------------- | -------------------------- |
 | id              | integer       | not null, primary key      |
-| created_at      | datetime      | not null                   |
-| updated_at      | datetime      | not null                   |
 | email\username  | varchar       | not null, indexed, unique  |
 | password_digest | varchar       | not null                   |
 | session_token   | varchar       | not null, unique, indexed  |
 | name            | varchar       | not null                   |
+| created_at      | datetime      | not null                   |
+| updated_at      | datetime      | not null                   |
 
 # Projects
 
@@ -31,10 +31,10 @@ user_id references users
 | col-name        | data type |      details               |
 | --------------- | --------- | -------------------------- |
 | id              | integer   | not null, primary key      |
-| created_at      | datetime  | not null                   |
-| updated_at      | datetime  | not null                   |
 | user_id         | integer   | not null, foreign-key      |
 | reward_id       | integer   | not null, foreign-key      |
+| created_at      | datetime  | not null                   |
+| updated_at      | datetime  | not null                   |
 
 user_id references users
 reward_id references rewards
@@ -66,12 +66,12 @@ reward_id references rewards
 | col-name        | data type |      details                                         |
 | --------------- | --------- | ---------------------------------------------------- |
 | id              | integer   | not null, primary key                                |
-| created_at      | datetime  | not null                                             |
-| updated_at      | datetime  | not null                                             |
 | amount          | integer   | not null, unique in combination with each project_id |
 | description     | text      |                                                      |
 | reward          | string    | not null                                             |
 | project_id      | integer   | not null, foreign-key                                |
+| created_at      | datetime  | not null                                             |
+| updated_at      | datetime  | not null                                             |
 
 project_id references projects
 
