@@ -5,30 +5,10 @@
 | id              | integer       | not null, primary key      |
 | created_at      | datetime      | not null                   |
 | updated_at      | datetime      | not null                   |
-| email\username  | string        | not null, indexed, unique  |
-| password_digest | string        | not null                   |
-| session_token   | string        | not null, unique, indexed  |
-| name            | string        | not null                   |
-| backings_id []  | integer array | foreign-key                |
-
-- backings_id [] references backings
-
-# Projects
-
-| col-name        | data type |      details               |
-| --------------- | --------- | -------------------------- |
-| id              | integer   | not null, primary key      |
-| created_at      | datetime  | not null                   |
-| updated_at      | datetime  | not null                   |
-| title           | string    | not null                   |
-| category        | string    | inclusion, not null        |
-| image_url       | string    |                            |
-| description     | text      |                            |
-| date_of_expiry  | datetime  | not null                   |
-| funding_goal    | integer   | not null                   |
-| user_id         | integer   | not null, foreign-key      |
-
-user_id references users
+| email\username  | varchar       | not null, indexed, unique  |
+| password_digest | varchar       | not null                   |
+| session_token   | varchar       | not null, unique, indexed  |
+| name            | varchar       | not null                   |
 
 # Backings
 
@@ -40,9 +20,45 @@ user_id references users
 | user_id         | integer   | not null, foreign-key      |
 | reward_id       | integer   | not null, foreign-key      |
 
-project_id references projects
 user_id references users
 reward_id references rewards
+
+# User Backings
+
+| col-name        | data type |      details               |
+| --------------- | --------- | -------------------------- |
+| id              | integer   | not null, primary key      |
+| backing_id      | integer   | not null, foreign-key      |
+| created_at      | datetime  | not null                   |
+| updated_at      | datetime  | not null                   |
+
+backings_id references backings
+
+# User Rewards
+
+| col-name        | data type |      details               |
+| --------------- | --------- | -------------------------- |
+| id              | integer   | not null, primary key      |
+| reward_id       | integer   | not null, foreign-key      |
+| created_at      | datetime  | not null                   |
+| updated_at      | datetime  | not null                   |
+
+reward_id references rewards
+
+# Projects
+
+| col-name        | data type |      details               |
+| --------------- | --------- | -------------------------- |
+| id              | integer   | not null, primary key      |
+| project_title   | varchar   | not null                   |
+| description     | text      | not null                   |
+| category        | varchar   | not null, inclusion        |
+| 
+| user_id         | integer   | not null, foreign-key      |
+| created_at      | datetime  | not null                   |
+| updated_at      | datetime  | not null                   |
+
+user_id references users
 
 # Rewards
 
