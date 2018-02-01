@@ -4,9 +4,10 @@
  },
  errors: {
    login: ["Invalid username\password"],
-   signupForm: ["Invalid username\password"],
    projectForm: ["Incomplete project details"],
-   rewardForm: ["Incomplete reward information"]
+   rewardForm: ["Incomplete reward information"],
+   signupForm: ["Invalid username\password"],
+   sessionForm: ["Invalid username\password"]
  },
  session: {
    current_user: {
