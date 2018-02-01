@@ -9,7 +9,10 @@
    rewardForm: ["Incomplete reward information"]
  },
  session: {
-   currentUserId: 3
+   current_user: {
+     id: 2,
+     name: "Alice"
+   }
  },
  entities: {
    backings: {
