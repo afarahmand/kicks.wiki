@@ -10,21 +10,24 @@
 | created_at      | datetime      | not null                   |
 | updated_at      | datetime      | not null                   |
 
-# Projects
+# Users
+
+| col-name        | data type     |      details               |
+| --------------- | ------------- | -------------------------- |
+| id              | integer       | not null, primary key      |
+| email           | string        | not null, unique, indexed  |
+| password_digest | string        | not null                   |
+| session_token   | string        | not null, unique, indexed  |
+| name            | string        | not null                   |
+| created_at      | datetime      | not null                   |
+| updated_at      | datetime      | not null                   |
+
+# Categories
 
 | col-name         | data type |      details               |
 | ---------------- | --------- | -------------------------- |
 | id               | integer   | not null, primary key      |
-| title            | string    | not null                   |
-| description      | text      | not null                   |
-| category         | string    | not null, inclusion        |
-| funding_end_date | datetime  | not null                   |
-| funding_goal     | integer   | not null                   |
-| user_id          | integer   | not null, foreign-key      |
-| created_at       | datetime  | not null                   |
-| updated_at       | datetime  | not null                   |
-
-user_id references users
+| name             | string    | not null, unique           |
 
 # Backings
 
