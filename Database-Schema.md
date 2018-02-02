@@ -15,7 +15,7 @@
 | col-name         | data type |      details               |
 | ---------------- | --------- | -------------------------- |
 | id               | integer   | not null, primary key      |
-| project_title    | string    | not null                   |
+| title            | string    | not null                   |
 | description      | text      | not null                   |
 | category         | string    | not null, inclusion        |
 | funding_end_date | datetime  | not null                   |
