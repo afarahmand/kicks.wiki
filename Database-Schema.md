@@ -1,3 +1,5 @@
+(All tables include created_at and updated_at fields as shown in the Users table)
+
 # Users
 
 | col-name        | data type     |      details               |
@@ -24,8 +26,6 @@
 | id              | integer   | not null, primary key      |
 | user_id         | integer   | not null, foreign-key      |
 | reward_id       | integer   | not null, foreign-key      |
-| created_at      | datetime  | not null                   |
-| updated_at      | datetime  | not null                   |
 
 user_id references users
 reward_id references rewards
@@ -36,8 +36,6 @@ reward_id references rewards
 | --------------- | --------- | -------------------------- |
 | id              | integer   | not null, primary key      |
 | backing_id      | integer   | not null, foreign-key      |
-| created_at      | datetime  | not null                   |
-| updated_at      | datetime  | not null                   |
 
 backings_id references backings
 
@@ -47,8 +45,6 @@ backings_id references backings
 | --------------- | --------- | -------------------------- |
 | id              | integer   | not null, primary key      |
 | reward_id       | integer   | not null, foreign-key      |
-| created_at      | datetime  | not null                   |
-| updated_at      | datetime  | not null                   |
 
 reward_id references rewards
 
@@ -61,8 +57,6 @@ reward_id references rewards
 | description     | text      |                                                      |
 | reward          | string    | not null                                             |
 | project_id      | integer   | not null, foreign-key                                |
-| created_at      | datetime  | not null                                             |
-| updated_at      | datetime  | not null                                             |
 
 project_id references projects
 
