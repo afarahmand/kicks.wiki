@@ -21,15 +21,19 @@
 
 # Projects
 
-| col-name         | data type |      details          |
-| ---------------- | --------- | --------------------- |
-| id               | integer   | not null, primary key |
-| title            | string    | not null              |
-| short_blurb      | text      | not null              |
-| description      | text      | not null              |
-| funding_amount   | integer   | not null              |
-| funding_end_date | datetime  | not null              |
-| category_id      | integer   | not null, inclusion   |
+| col-name         | data type |      details                     |
+| ---------------- | --------- | -------------------------------- |
+| id               | integer   | not null, primary key            |
+| title            | string    | not null                         |
+| short_blurb      | text      | not null                         |
+| description      | text      | not null                         |
+| funding_amount   | integer   | not null                         |
+| funding_end_date | datetime  | not null                         |
+| image_url        | string    |                                  |
+| category_id      | integer   | not null, inclusion, foreign-key |
+| user_id          | integer   | not null, foreign-key            |
+
+category_id references Category table, user_id references Users table
 
 # Backings
 
