@@ -19,6 +19,17 @@
 | id               | integer   | not null, primary key      |
 | name             | string    | not null, unique           |
 
+# Projects
+
+| col-name         | data type |      details          |
+| ---------------- | --------- | --------------------- |
+| id               | integer   | not null, primary key |
+| title            | string    | not null              |
+| short_blurb      | text      | not null              |
+| description      | text      | not null              |
+| funding_amount   | integer   | not null              |
+| funding_end_date | datetime  | not null              |
+
 # Backings
 
 | col-name        | data type |      details               |
