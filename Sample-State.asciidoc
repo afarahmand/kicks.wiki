@@ -23,14 +23,10 @@
        amount: 20
      }
    }
-   rewards: {
-     1: {
-       id: 1;
-       amount: 20,
-       description: "We can do so and so with this much...",
-       reward: "A widget from our first production run!",
-       project_id: 1
-     }
+   categories: {
+     1: "Art",
+     2: "Food"
+     3: ...
    }
    projects: {
      1: {
@@ -46,11 +42,22 @@
      }
      2: {...
    }
+   rewards: {
+     1: {
+       id: 1;
+       amount: 20,
+       description: "We can do so and so with this much...",
+       reward: "A widget from our first production run!",
+       project_id: 1
+     }
+   }
    users: {
      1: {
        id: 1,
-       name: "Joe"
-     }
+       name: "Joe",
+       email: "Joe@email.com"
+     },
+     ...
    }
 }
 ----
