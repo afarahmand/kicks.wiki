@@ -29,6 +29,7 @@
 | description      | text      | not null              |
 | funding_amount   | integer   | not null              |
 | funding_end_date | datetime  | not null              |
+| category_id      | integer   | not null, inclusion   |
 
 # Backings
 
