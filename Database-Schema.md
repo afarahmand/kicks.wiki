@@ -78,6 +78,9 @@ project_id references projects
 
 # Associations
 
+Category
+* has many projects
+
 User
 * has many projects
 * has many backings
