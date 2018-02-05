@@ -12,13 +12,6 @@
 | created_at      | datetime      | not null                   |
 | updated_at      | datetime      | not null                   |
 
-# Categories
-
-| col-name         | data type |      details               |
-| ---------------- | --------- | -------------------------- |
-| id               | integer   | not null, primary key      |
-| name             | string    | not null, unique           |
-
 # Projects
 
 | col-name         | data type |      details                     |
@@ -30,10 +23,10 @@
 | funding_amount   | integer   | not null                         |
 | funding_end_date | datetime  | not null                         |
 | image_url        | string    |                                  |
-| category_id      | integer   | not null, inclusion, foreign-key |
+| category         | string    | not null, inclusion              |
 | user_id          | integer   | not null, foreign-key            |
 
-category_id references Category table, user_id references Users table
+user_id references Users table
 
 # Backings
 
@@ -78,9 +71,6 @@ project_id references projects
 
 # Associations
 
-Category
-* has many projects
-
 User
 * has many projects
 * has many backings
@@ -88,7 +78,6 @@ User
 
 Projects
 * belongs to user
-* belongs to category
 * has many backings
 * has many rewards
 * has many backers through backings
