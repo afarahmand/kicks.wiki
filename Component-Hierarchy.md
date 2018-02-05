@@ -19,15 +19,15 @@ All other components rendered in main page
     * SessionFormContainer, SessionForm
     * state: errors
   
-  * Route /#/newproject
+  * Route /#/projects/new
     * ProjectFormContainer + ProjectForm
     * state: errors
   
-  * Route /#/project/:id
+  * Route /#/projects/:id
     * ProjectShowContainer + ProjectShow
     * state: projects[:id], user[:id]
   
-  * Route /#/project/:id/addreward
+  * Route /#/projects/:id/addreward
     * RewardFormContainer + RewardForm
     * state: projects[:id]
   
