@@ -36,7 +36,7 @@
        description: "A new way to dry clothes!",
        category: "Technology",
        funding_end_date: "1/1/2019",
-       funding_goal: "000",
+       funding_goal: "1000",
        user_id: 1,
        rewards: [1, 3, 7, 10]
      }
