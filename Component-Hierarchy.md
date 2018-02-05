@@ -19,7 +19,8 @@ All other components rendered in main page
     * SessionFormContainer, SessionForm
     * state: errors
   
-  * Route /#/projects/new
+  * Route /#/projects/new OR
+          /#/projects/:id/edit
     * ProjectFormContainer + ProjectForm
     * state: errors
   
