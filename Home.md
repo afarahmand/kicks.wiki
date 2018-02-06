@@ -1,4 +1,4 @@
-[Link to Quikstarter!](https://quikstarter.herokuapp.com/
+[Link to Quikstarter!](https://quikstarter.herokuapp.com/)
 
 * [MVP List](https://github.com/afarahmand/kicks/wiki/MVP-List)
 * [DB Schema](https://github.com/afarahmand/kicks/wiki/Database-Schema)
