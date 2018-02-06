@@ -18,10 +18,10 @@ Sign In Page
   - project index container (state: subset of each project's info)
   - project index component
     - project index item component
-- Sign Up\In page
+- Sign Up\In page (done)
   - session container (state: session, errors of session\user form)
   - session\user form component
-- New Project page
+- New Project page (done)
   - project container (state: errors.projectForm)
   - project form component
 - New Reward page
