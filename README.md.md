@@ -11,6 +11,7 @@ Quikstarter is a single-page app made to clone features from kickstarter.com.  I
 Signed in users are allowed to create projects.  Users not signed in are redirected away to the home page.
 
 ![New Project Page1](https://raw.githubusercontent.com/afarahmand/kicks/master/Wireframes/screenshots/new_project_page1.png)
+
 ![New Project Page2](https://raw.githubusercontent.com/afarahmand/kicks/master/Wireframes/screenshots/new_project_page2.png)
 
 ### Project Update
