@@ -7,6 +7,9 @@ Quikstarter is a single-page app made to clone features from kickstarter.com.  I
 
 ## Features
 
+### Home Page
+The home page will filter the displayed projects by category based on the clicked tab.
+
 ### Project Creation
 Signed in users are allowed to create projects.  Users not signed in are redirected away to the home page.
 
@@ -15,7 +18,7 @@ Signed in users are allowed to create projects.  Users not signed in are redirec
 ![New Project Page2](https://raw.githubusercontent.com/afarahmand/kicks/master/Wireframes/screenshots/new_project_page2.png)
 
 ### Project Update
-The new project page and the edit project page share the same project form component.  The component will dynamically render apporpriate fields for a new project or when editing a project.  Only the user who created the project is able to edit it, other users, whether signed in or not, are redirected away.
+The new project page and the edit project page share the same project form component.  The component will dynamically render appropriate fields for a new project or when editing a project.  Only the user who created the project is able to edit it, other users, whether signed in or not, are redirected away.
 
 ### Project Show
 On the project show page, users can view details for a project.  If a user is the creator of the project and signed in, the page renders buttons for project edit and deletion.
