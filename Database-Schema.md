@@ -39,22 +39,15 @@ user_id references Users table
 user_id references users
 reward_id references rewards
 
-# User Backings
-
-| col-name        | data type |      details               |
-| --------------- | --------- | -------------------------- |
-| id              | integer   | not null, primary key      |
-| backing_id      | integer   | not null, foreign-key      |
-
-backings_id references backings
-
 # User Rewards
 
 | col-name        | data type |      details               |
 | --------------- | --------- | -------------------------- |
 | id              | integer   | not null, primary key      |
+| user_id         | integer   | not null, foreign-key      |
 | reward_id       | integer   | not null, foreign-key      |
 
+user_id references users
 reward_id references rewards
 
 # Rewards
