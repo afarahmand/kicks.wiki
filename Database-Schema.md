@@ -57,6 +57,7 @@ User
 * has many projects
 * has many backings
 * has many rewards through backings
+* has many backed_projects...?
 
 Projects
 * belongs to user
