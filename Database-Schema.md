@@ -39,17 +39,6 @@ user_id references Users table
 user_id references users
 reward_id references rewards
 
-# User Rewards
-
-| col-name        | data type |      details               |
-| --------------- | --------- | -------------------------- |
-| id              | integer   | not null, primary key      |
-| user_id         | integer   | not null, foreign-key      |
-| reward_id       | integer   | not null, foreign-key      |
-
-user_id references users
-reward_id references rewards
-
 # Rewards
 
 | col-name        | data type |      details                                         |
