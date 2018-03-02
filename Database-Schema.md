@@ -65,5 +65,10 @@ Projects
 * has many rewards
 * has many backers through backings
 
+Backings
+* belongs_to user
+* belongs_to reward
+* has_one project through reward
+
 Rewards
 * belongs to project
