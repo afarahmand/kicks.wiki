@@ -3,12 +3,15 @@
   - /signin
   - /signup
   - /projects/new
-  - /project/:id
-  - /project/:id/rewards/new
+  - /projects/:id
+  - /projects/:id/rewards/new
+  - /users/:id
   - /discover
-  - /discover/recommended
+  - /search
 
 # BE API
+  - backings
+    - POST api/projects/:project_id/rewards/:reward_id/backings
   - users
     - GET api/user/:id - user show page info
     - POST api/users - sign up
