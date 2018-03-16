@@ -1,16 +1,15 @@
 (All tables include created_at and updated_at fields as shown in the Users table)
 
-# Users
+# Backings
 
-| col-name        | data type     |      details               |
-| --------------- | ------------- | -------------------------- |
-| id              | integer       | not null, primary key      |
-| email           | string        | not null, unique, indexed  |
-| password_digest | string        | not null                   |
-| session_token   | string        | not null, unique, indexed  |
-| name            | string        | not null                   |
-| created_at      | datetime      | not null                   |
-| updated_at      | datetime      | not null                   |
+| col-name        | data type |      details               |
+| --------------- | --------- | -------------------------- |
+| id              | integer   | not null, primary key      |
+| user_id         | integer   | not null, foreign-key      |
+| reward_id       | integer   | not null, foreign-key      |
+
+user_id references users
+reward_id references rewards
 
 # Projects
 
@@ -28,17 +27,6 @@
 
 user_id references Users table
 
-# Backings
-
-| col-name        | data type |      details               |
-| --------------- | --------- | -------------------------- |
-| id              | integer   | not null, primary key      |
-| user_id         | integer   | not null, foreign-key      |
-| reward_id       | integer   | not null, foreign-key      |
-
-user_id references users
-reward_id references rewards
-
 # Rewards
 
 | col-name        | data type |      details                                         |
@@ -50,6 +38,18 @@ reward_id references rewards
 | project_id      | integer   | not null, foreign-key                                |
 
 project_id references projects
+
+# Users
+
+| col-name        | data type     |      details               |
+| --------------- | ------------- | -------------------------- |
+| id              | integer       | not null, primary key      |
+| email           | string        | not null, unique, indexed  |
+| password_digest | string        | not null                   |
+| session_token   | string        | not null, unique, indexed  |
+| name            | string        | not null                   |
+| created_at      | datetime      | not null                   |
+| updated_at      | datetime      | not null                   |
 
 # Associations
 
