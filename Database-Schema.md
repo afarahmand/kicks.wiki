@@ -34,7 +34,7 @@ user_id references Users table
 | id              | integer   | not null, primary key                                |
 | amount          | integer   | not null, unique in combination with each project_id |
 | description     | text      |                                                      |
-| reward          | string    | not null                                             |
+| title           | string    | not null                                             |
 | project_id      | integer   | not null, foreign-key                                |
 
 project_id references projects
