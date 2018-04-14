@@ -7,11 +7,8 @@ New Project Page
 [[https://github.com/afarahmand/kicks/blob/master/Wireframes/New_reward_page.jpg]]
 New Reward Page
 
-[[https://github.com/afarahmand/kicks/blob/master/Wireframes/Sign_up_page.jpg]]
-Sign Up Page
-
-[[https://github.com/afarahmand/kicks/blob/master/Wireframes/Sign_in_page.jpg]]
-Sign In Page
+[[https://github.com/afarahmand/kicks/blob/master/Wireframes/Sign_up-in_page.jpg]]
+Sign Up\In Page
 
 
 - Home page
