@@ -4,7 +4,7 @@
  },
  errors: {
    project: ["Incomplete project details"],
-   rewardForm: ["Incomplete reward information"],
+   reward: ["Incomplete reward information"],
    signup: ["Invalid username\password"],
    session: ["Invalid username\password"]
  },
@@ -55,7 +55,8 @@
      1: {
        id: 1,
        name: "Joe",
-       email: "Joe@email.com"
+       email: "Joe@email.com",
+       image_url: "www.i.imgur.com/abcdefg"
      },
      ...
    }
