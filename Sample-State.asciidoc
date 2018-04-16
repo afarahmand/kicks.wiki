@@ -3,8 +3,8 @@
  ui: {
  },
  errors: {
-   project: ["Incomplete project details"],
-   reward: ["Incomplete reward information"],
+   projects: ["Incomplete project details"],
+   rewards: ["Incomplete reward information"],
    signup: ["Invalid username\password"],
    session: ["Invalid username\password"]
  },
